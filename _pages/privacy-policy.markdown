@@ -7,7 +7,7 @@ description: "팔글(Palgle)의 개인정보처리방침입니다. 본 블로그
 
 본 개인정보처리방침은 [팔글(Palgle)]({% link index.html %})(이하 '본 블로그')이 방문자의 개인정보를 어떻게 존중하고 보호하는지 투명하게 고지하기 위해 작성되었습니다.
 
-본 블로그는 회원가입 제도를 운영하지 않으며, 구글 애드센스(Google AdSense) 등의 제3자 타깃팅 광고 및 구글 애널리틱스(Google Analytics)를 포함한 외부 사용자 추적 분석 도구를 일체 사용하지 않습니다.
+본 블로그는 회원가입 제도를 운영하지 않습니다. Google AdSense 광고와 Google Analytics를 사용하며, 이 서비스들은 광고 제공 및 사이트 이용 분석을 위해 쿠키 또는 유사 기술을 사용할 수 있습니다. 광고 개인화 및 데이터 사용 방식은 Google의 [광고 정책](https://policies.google.com/technologies/ads)과 [개인정보처리방침](https://policies.google.com/privacy)을 참고해 주세요.
 
 ---
 
