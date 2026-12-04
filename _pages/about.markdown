@@ -1,54 +1,42 @@
 ---
 layout: single
-title: About
+title: 팔글 소개
 permalink: /about/
-description: "팔글(Palgle)은 20년 경력의 테크 리더 이삼구가 운영하는 IT 전문 미디어로, AI 기반의 초고속 사업화 워크플로우와 시스템 온보딩 인사이트를 공유합니다."
+description: "2005년에 시작한 개인 블로그 팔글과 운영자 이삼구, 개발 중인 프로젝트와 도구를 소개합니다."
 ---
 
-## 팔글(Palgle) - 아이디어를 비즈니스로, AI와 풀스택 기술의 융합
+## 팔글
 
-**"팔글은 변화하는 IT 패러다임 속에서 아이디어를 빠르게 제품화하고, 조직의 온보딩을 극대화하는 실전 워크플로우를 다룹니다."**
+팔글은 2005년 11월에 시작한 개인 블로그입니다. 처음에는 Google과 인터넷 서비스에 관한 소식을 주로 다뤘습니다. 시간이 지나면서 관심사가 넓어져 지금은 개발, AI, 소프트웨어와 서비스를 만들고 운영하며 배운 점도 함께 기록하고 있습니다.
 
-[팔글]({% link index.html %})은 2005년 11월 24일 첫 발을 내딛은 이래, 끊임없이 진화해 온 IT 전문 미디어 블로그입니다. 초기에는 글로벌 테크 트렌드와 구글 생태계를 기민하게 전달하는 창구 역할을 했으며, 현재는 **AI 기술을 활용한 비즈니스 아이디어의 고속 사업화(PoC) 및 최적화된 온보딩 워크플로우**를 전파하는 플랫폼으로 정체성을 확장했습니다.
+글의 주제는 그때그때 관심을 두는 기술과 경험에 따라 달라집니다. 오래된 글에는 지금과 맞지 않는 내용이 있을 수 있고, 직접 써보고 알게 된 점과 생각을 정리해 두는 공간으로 운영하고 있습니다.
 
-특정 프레임워크나 언어에 갇히지 않고 웹, 모바일, 인프라를 아우르는 **'올 스택(All-Stack)'** 관점에서 기술을 바라봅니다. 복잡한 아키텍처를 단순화하고, 개발 프로세스를 효율화하여 가치를 만들어내는 실전적 방법론을 독자들과 나누고 있습니다. 론칭 이후 지금까지 모든 콘텐츠는 발행인 이삼구의 책임 편집 하에 전문성을 유지해 오고 있습니다.
+## 운영자
 
-### 주요 히스토리 및 대외 활동
+안녕하세요, 이삼구입니다. 1999년부터 IT 분야에서 일해 왔고, 웹과 모바일 서비스 개발부터 백엔드와 시스템 운영까지 여러 일을 경험했습니다. 실무에서 알게 된 점을 나누고 싶어 블로그를 시작했고, 지금도 프로젝트를 만들고 운영하면서 배운 내용을 이곳에 적고 있습니다.
 
-* **미디어 제휴**: [조선일보 인터넷판](http://www.chosun.com/economy/news/200609/200609050186.html) 및 ZDNet Korea 전문 블로그 선정
-* **수상 및 인증**: 올블로그(Allblog) 블로거 TOP 100 19위 선정, 한국언론재단 뉴스 빅데이터 활용 스타트업 대회 수상
-* **오픈소스 생태계 기여**: AI 기반 소프트웨어 빌딩 방법론 및 시스템 현대화 솔루션을 기획·개발하여 GitHub 오픈소스 프로젝트로 리드하고 있습니다.
+제가 하는 프로젝트와 도구는 [REPL Works 쇼케이스](https://www.repl.net/showcase/)와 [도구 소개](https://www.repl.net/tools/)에 모아 두었습니다. 주요 항목을 간단히 소개합니다.
 
-팔글의 콘텐츠 제휴, 기술 자문, 스타트업 비즈니스 협업 및 빌딩에 관심이 있으신 분은 언제든 이메일([editor@palgle.com](mailto:editor@palgle.com))로 연락 주시기 바랍니다.
+### 프로젝트
 
----
+* [REPL Works 웹사이트](https://www.repl.net/showcase/repl-works-website/): REPL Works 개발 방식과 문서를 소개하는 사이트입니다.
+* [WIFI Note](https://www.repl.net/showcase/wifinote/): 매장이나 공간에서 사용할 Wi-Fi 안내문을 만드는 웹 서비스입니다.
+* [Image Forge](https://www.repl.net/showcase/imageforge/): 이미지 변환 서비스와 CDN 캐시 관리 도구입니다.
+* [ManualPress](https://www.repl.net/showcase/manualpress/): Git 저장소의 Markdown 문서를 버전별 사이트로 발행하는 문서 플랫폼입니다.
+* [REPL WMS](https://www.repl.net/showcase/repl-wms/): 주문 처리, 피킹, 바코드 검수와 재고 관리를 다루는 창고 관리 시스템입니다.
+* [nherd](https://www.repl.net/showcase/nherd/): Vite와 Astro 개발 서버를 Laravel Herd의 프로젝트별 HTTPS 주소에 연결하는 macOS 도구입니다.
+* [ETERNOps](https://www.repl.net/showcase/eternops/): 서비스 운영 자동화와 장기적인 시스템 관리를 다루는 프로젝트입니다.
+* [ETERN Labs](https://www.repl.net/showcase/etern-labs/): 새로운 아이디어와 기술을 시험하는 실험 프로젝트입니다.
+* [MMA (Multi-Model Agent)](https://www.repl.net/showcase/mma/): 사람과 여러 AI 에이전트가 함께 작업하는 방식을 살펴보는 프로젝트입니다.
+* [AI Issue Publisher](https://www.repl.net/showcase/ai-issue/): AI와 정리한 작업 내용을 검토한 뒤 GitHub Issue로 등록하는 도구입니다.
+* [Cool Restore](https://www.repl.net/showcase/coolrestore/): Coolify 스토리지 백업을 복구하는 명령줄 도구입니다.
 
-## Editor & Founder: 이삼구(Samgu Lee)
+### 개발 도구
 
-**"20년 이상의 풀스택 엔지니어링 경험과 리더십을 바탕으로, 복잡함을 걷어내고 단순함의 가치를 만듭니다."**
+REPL Works 프로젝트에서 사용하는 도구도 공개하고 있습니다.
 
-1999년 벤처 광풍의 한가운데서 무역 플랫폼 빌딩으로 커리어를 시작한 이래, 지난 20여 년간 실무 엔지니어부터 CTO(개발이사), 스타트업 공동 창업자에 이르기까지 IT 비즈니스의 전 과정을 온몸으로 이끌어왔습니다. 20개 이상의 대규모 프로젝트를 성공적으로 론칭 및 운영했으며, 탄탄한 백엔드 인프라 설계부터 모바일 앱 프로덕션, CICD 파이프라인 자동화까지 깊게 관여해 온 풀스택 소프트웨어 엔지니어이자 테크 리더입니다.
+* [REPL CLI](https://www.repl.net/tools/): 프로젝트 문서를 초기화·동기화하고, 작업 상태와 규칙을 확인하는 명령줄 도구입니다.
+* [AI Issue Publisher](https://www.repl.net/tools/): AI가 작성한 Markdown을 사람이 확인한 뒤 GitHub Issue로 게시합니다. [GitHub 저장소](https://github.com/replworks/ai-issue)
+* [Cool Restore](https://www.repl.net/tools/): Coolify 백업을 복구하기 전에 변경 계획을 확인하고, 명시적으로 실행할 수 있게 돕습니다. [GitHub 저장소](https://github.com/replworks/coolrestore)
 
-뉴질랜드 오클랜드에서의 글로벌 경험을 거쳐, 현재는 한국을 기반으로 소속에 얽매이지 않고 AI 기술을 활용한 독립적인 프로젝트 빌딩과 글로벌 커뮤니케이션 역량 강화에 몰두하고 있습니다.
-
-### 파운더(Founder)로서 리드 중인 주요 프로젝트
-
-* **[ReplWorks](https://github.com/replworks) (Founder)**: 인공지능(AI)을 결합하여 비즈니스 아이디어를 가장 빠른 소프트웨어 가치(PoC)로 전환하는 엔지니어링 워크플로우 방법론을 정립하고 있습니다.
-* **[ETERNOps](https://github.com/eternops) (Founder)**: 기존 프로덕션 시스템의 안전한 이관(Migration), 현대화(Modernization), 재해 복구 및 운영 안정화를 돕는 아키텍처 솔루션을 제시합니다.
-
-### 핵심 역량 및 과거 성과
-
-* **Agile & Team Onboarding**: 달콤소프트 개발이사 시절 80명 규모의 조직 개편을 주도하며 업데이트 주기를 4개월에서 1개월로 단축하고 버그율을 80% 이상 감소시키는 등, 팀의 초고속 온보딩과 효율 극대화에 성공했습니다.
-* **Scale-up & IR**: 이에쓰씨 컴퍼니 개발 리더로서 WMS 및 이커머스 통합 시스템을 설계하여 제품 범위를 9배 확장하고 매출 대비 재고 효율을 280% 끌어올렸으며, 5백만 달러 이상의 투자(IR) 유치에 기술적 중추 역할을 했습니다.
-* **Cross-Industry Partnership**: SK텔레콤, 다음(Daum), 카카오(티스토리), 네이버 등 국내 유수의 대기업은 물론 다양한 테크 스타트업들과의 기술 파트너십 및 비즈니스 협상을 성공적으로 완수했습니다.
-
-사람들이 즐겁고 생산적으로 사용할 수 있는 플랫폼과 시스템을 만드는 것이 저의 변하지 않는 목표입니다.
-
-### Channels
-
-* **LinkedIn**: [linkedin.com/in/cable8mm](https://www.linkedin.com/in/cable8mm)
-* **GitHub**: [github.com/cable8mm](https://github.com/cable8mm) (Personal)
-* **Open-Source Organizations**:
-  * [GitHub / replworks](https://github.com/replworks) - AI 기반 소프트웨어 빌딩 워크플로우 방법론
-  * [GitHub / eternops](https://github.com/eternops) - 레거시 마이그레이션 및 시스템 안정화 솔루션
-* **Contact**: [cable8mm@gmail.com](mailto:cable8mm@gmail.com)
+글에 오류가 있거나 나누고 싶은 의견이 있으면 [이메일](mailto:editor@palgle.com)로 알려 주세요.
