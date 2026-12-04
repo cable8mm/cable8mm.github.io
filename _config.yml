@@ -18,9 +18,9 @@ minimal_mistakes_skin: "dark" # "air", "aqua", "contrast", "dark", "dirt", "neon
 locale: "ko-KR"
 title: "팔글 (Palgle)"
 title_separator: "-"
-subtitle: "From Idea to Production: AI-Driven Workflows & Systems" # site tagline that appears below site title in masthead
+subtitle: "아이디어에서 제품까지: AI 기반 워크플로우와 시스템" # site tagline that appears below site title in masthead
 name: "Samgu Lee"
-description: "26년 차 테크 블로거 이삼구의 AI 기반 초고속 사업화(repl.net) 및 고퀄리티 서비스 현대화·운영 안정화(etern.co.kr) 인사이트."
+description: "이삼구가 운영하는 팔글은 AI 기반 제품 개발과 풀스택 기술, 서비스 현대화와 운영 경험을 다루는 테크 블로그입니다."
 url: "https://www.palgle.com" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl: "" # the subpath of your site, e.g. "/blog"
 repository: cable8mm/cable8mm.github.io # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
